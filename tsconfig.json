@@ -1,0 +1,1 @@
+{"compilerOptions":{"baseUrl":".","paths":{"@/*":["./*"]},"target":"es2022","lib":["dom","esnext"],"jsx":"preserve","module":"esnext","moduleResolution":"bundler","strict":true,"skipLibCheck":true,"noEmit":true,"allowJs":true,"esModuleInterop":true,"plugins":[{"name":"next"}]},"include":["**/*.ts","**/*.tsx","next-env.d.ts"]}

@@ -1,0 +1,22 @@
+:root{--bg:#faf9ff;--card:#fff;--fg:#1b1a2e;--mut:#6b6a85;--ac:#6c4cf5;--bd:#e6e3f5}
+[data-theme=dark]{--bg:#0f0e1a;--card:#1a1930;--fg:#ecebff;--mut:#9d9bbd;--bd:#2d2b4a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+button,input,select,textarea{font:inherit;color:inherit}
+.app{display:flex;height:100dvh}
+.side{width:270px;background:var(--card);border-right:1px solid var(--bd);padding:12px;display:flex;flex-direction:column;gap:8px;overflow:auto;transition:transform .25s}
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.top{display:flex;gap:8px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--bd)}
+.msgs{flex:1;padding:16px;display:flex;flex-direction:column;gap:14px;max-width:860px;width:100%;margin:0 auto}
+.u{align-self:flex-end;background:var(--ac);color:#fff;border-radius:18px 18px 4px 18px;padding:10px 14px;max-width:85%;animation:in .25s}
+.a{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:12px 16px;animation:in .25s;overflow-x:auto}
+.a table{border-collapse:collapse}.a td,.a th{border:1px solid var(--bd);padding:4px 8px}.a pre{background:var(--bg);padding:10px;border-radius:10px;overflow:auto}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.btn{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:6px 10px;cursor:pointer}
+.btn.p{background:var(--ac);color:#fff;border:0}
+.box{margin:10px auto;padding:10px;background:var(--card);border:1px solid var(--bd);border-radius:20px;max-width:860px;width:calc(100% - 20px)}
+.box textarea{width:100%;border:0;outline:0;background:transparent;resize:none;min-height:44px}
+.chip{position:relative;display:inline-block;margin:0 6px 6px 0}.chip img{height:56px;border-radius:8px}
+.hero{margin:auto;text-align:center;padding:20px}.hero h1{font-size:2rem;margin:0 0 6px}
+.dot{animation:b 1s infinite}@keyframes b{50%{opacity:.2}}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.menu{display:none}
+@media(max-width:760px){.side{position:fixed;inset:0 auto 0 0;z-index:5;transform:translateX(-100%)}.side.open{transform:none}.menu{display:inline-block}}
